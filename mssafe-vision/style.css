@@ -26,3 +26,6 @@ details{border:1px solid var(--line);border-radius:14px;background:var(--bg);pad
 footer{background:#081122;color:#c9d1e2;padding:28px max(5vw,16px) 96px;font-size:14px}footer .nw a{text-decoration:none}
 .fab{position:fixed;right:16px;bottom:16px;z-index:6;background:#1faa59;color:#fff;border-radius:40px;padding:12px 22px;font-weight:700;text-decoration:none;box-shadow:0 8px 22px #0005}
 @media(max-width:640px){.links{order:3;width:100%}}
+
+.hw.top{flex-direction:column;text-align:center;gap:24px}.hw.top>div{flex:none}.hw.top>.logocard{width:min(240px,100%);margin:0}.hw.top .acts{justify-content:center}.hw.top+*{margin-top:0}
+.hero:has(.top){padding-top:28px}
