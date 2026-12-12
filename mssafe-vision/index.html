@@ -23,18 +23,46 @@ section{padding:48px 0;scroll-margin-top:90px}
 article,.grid li{background:#fff;border:1px solid #dde3ec;border-radius:10px;padding:18px}
 .check{padding-left:20px;margin-top:12px}
 footer{background:#0b1b33;color:#fff;text-align:center;padding:24px}
+
+:root{--n:#0f1a2b;--g:#c29a36;--gl:#e6c874}
+body{background:#faf8f3;color:var(--n)}
+header{background:#fff;color:var(--n);box-shadow:0 2px 14px #0f1a2b1a;z-index:5}
+header a{color:var(--n);font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em}
+.brand img{width:44px;height:44px}
+.hero{background:radial-gradient(circle at 50% 0,#24406a,var(--n) 70%);padding:52px 0 60px;border-bottom:5px solid var(--g)}
+.hero img{width:170px;height:170px;border-radius:50%;box-shadow:0 0 0 6px #c29a3655,0 18px 40px #0008;margin-bottom:22px}
+h1{letter-spacing:.02em;line-height:1.15}
+.tag{color:var(--gl)}
+.btn{background:#1faa59;border-radius:40px;padding:14px 28px;box-shadow:0 8px 20px #1faa5955}
+.btn.alt{background:none;border:2px solid var(--gl);box-shadow:none;margin-left:8px;padding:12px 26px}
+h2{text-align:center;font-size:1.8rem;margin-bottom:32px}
+h2:after{content:"";display:block;width:60px;height:4px;background:var(--g);margin:10px auto 0;border-radius:4px}
+article,.grid li{border:0;border-radius:16px;box-shadow:0 8px 24px #0f1a2b14;transition:transform .2s}
+article{border-top:4px solid var(--g);padding:24px}
+article:hover,.grid li:hover{transform:translateY(-4px)}
+article svg{width:44px;height:44px;stroke:var(--g);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.grid li{display:flex;align-items:center;gap:12px;font-weight:600}
+.grid li:before{content:"\2713";flex:0 0 28px;height:28px;border-radius:50%;background:var(--n);color:var(--gl);display:grid;place-items:center}
+#about,#contact{background:var(--n);color:#fff;text-align:center}
+.check{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.check li{border:1px solid var(--g);color:var(--gl);border-radius:30px;padding:6px 16px}
+footer{background:#08101c;color:var(--gl);padding:24px 24px 90px}
+.fab{position:fixed;right:16px;bottom:16px;background:#1faa59;color:#fff;border-radius:40px;padding:14px 22px;font-weight:700;text-decoration:none;box-shadow:0 8px 22px #0005}
 </style>
+<link rel="icon" href="logo.png">
 </head>
 <body>
-<header><div class="w"><strong>MS SAFE-VISION</strong><nav><a href="#services">Services</a><a href="#about">About</a><a href="#industries">Industries</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="w"><span class="brand"><img src="logo.png" alt="">MS SAFE-VISION</span><nav><a href="#services">Services</a><a href="#about">About</a><a href="#industries">Industries</a><a href="#contact">Contact</a></nav></div></header>
 <main>
-<div class="hero"><div class="w"><h1>MS SAFE-VISION</h1><p class="tag">YOUR SAFETY, OUR PRIORITY</p><p>Your CCTV and security surveillance partner in Karachi.</p><a class="btn" href="https://wa.me/message/HEDJUBKHEMS3H1">WhatsApp for a Quotation</a></div></div>
-<section><div class="w"><h2>What We Do</h2><div class="grid"><article><h3>CCTV Camera Installation</h3><p>Professional CCTV installation for homes, offices and businesses, planned around the areas you need to watch.</p></article><article><h3>CCTV Maintenance &amp; AMC</h3><p>Regular maintenance, system inspection and Annual Maintenance Contracts to keep your system working.</p></article><article><h3>CCTV Troubleshooting</h3><p>We diagnose camera faults, connectivity issues, recording problems and system errors.</p></article><article><h3>NVR / DVR &amp; IP Camera Solutions</h3><p>Installation, configuration and support for NVR, DVR and IP camera systems.</p></article></div></div></section>
+<div class="hero"><div class="w"><img src="logo.png" alt="MS SAFE-VISION logo"><h1>MS SAFE-VISION</h1><p class="tag">YOUR SAFETY, OUR PRIORITY</p><p>Your CCTV and security surveillance partner in Karachi.</p><a class="btn" href="https://wa.me/message/HEDJUBKHEMS3H1">WhatsApp for a Quotation</a> <a class="btn alt" href="#services">Our Services</a></div></div>
+<section><div class="w"><h2>What We Do</h2><div class="grid"><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l14-3 2 7-14 3zM8 14v4H3M17 9l4 1"/></svg><h3>CCTV Camera Installation</h3><p>Professional CCTV installation for homes, offices and businesses, planned around the areas you need to watch.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 0 0-5 5l-6 6 4 4 6-6a4 4 0 0 0 5-5l-3 3-4-4z"/></svg><h3>CCTV Maintenance &amp; AMC</h3><p>Regular maintenance, system inspection and Annual Maintenance Contracts to keep your system working.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v4M11 15h.01"/></svg><h3>CCTV Troubleshooting</h3><p>We diagnose camera faults, connectivity issues, recording problems and system errors.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><h3>NVR / DVR &amp; IP Camera Solutions</h3><p>Installation, configuration and support for NVR, DVR and IP camera systems.</p></article></div></div></section>
 <section id="services"><div class="w"><h2>Our Services</h2><ul class="grid"><li>CCTV Camera Installation</li><li>CCTV Maintenance &amp; AMC</li><li>CCTV Troubleshooting</li><li>IP Camera Solutions</li><li>NVR / DVR Installation &amp; Support</li><li>PTZ Camera Systems</li><li>Preventive Maintenance</li><li>Surveillance System Consultation</li></ul></div></section>
 <section id="about"><div class="w"><h2>About MS SAFE-VISION</h2><p>MS SAFE-VISION is a security and surveillance company in Karachi, Pakistan, focused on CCTV installation, maintenance, troubleshooting and security technology support.</p><h3 style="margin-top:20px">Our Commitment</h3><ul class="check"><li>Professional Service</li><li>Reliable Security Solutions</li><li>Customer Satisfaction</li><li>Preventive Maintenance Support</li></ul></div></section>
 <section id="industries"><div class="w"><h2>Industries We Serve</h2><ul class="grid"><li>Factories &amp; Industrial Facilities</li><li>Hotels &amp; Restaurants</li><li>Shopping Malls &amp; Retail Stores</li><li>Warehouses &amp; Logistics</li><li>Corporate Offices</li><li>Schools &amp; Educational Institutions</li><li>Hospitals &amp; Healthcare Facilities</li><li>Residential Properties</li></ul></div></section>
 <section id="contact"><div class="w"><h2>Contact Us</h2><p>Karachi, Pakistan<br>Monday to Saturday, 10:00 AM to 7:00 PM</p><a class="btn" href="https://wa.me/message/HEDJUBKHEMS3H1">Message on WhatsApp</a></div></section>
 </main>
 <footer>&copy; 2026 MS SAFE-VISION</footer>
+<a class="fab" href="https://wa.me/message/HEDJUBKHEMS3H1">WhatsApp</a>
 </body>
 </html>
