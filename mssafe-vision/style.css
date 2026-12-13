@@ -34,3 +34,4 @@ footer{background:#081122;color:#c9d1e2;padding:28px max(5vw,16px) 96px;font-siz
 @media(min-width:700px){.side .hw2{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:40px;align-items:center}.side .head{display:contents}.side .hw2>*,.side .head>div{grid-column:1}.side .head img{grid-column:2;grid-row:1/span 3;width:clamp(220px,27vw,300px);margin-right:12px}}
 @media(min-width:700px){.side .hw2{display:grid;grid-template-columns:1fr auto;column-gap:40px;align-content:center;align-items:center}.side .head{display:contents}.side .head>div{grid-column:1}.side .hw2>p,.side .hw2>.acts{grid-column:1}.side .head img{grid-column:2;grid-row:1/span 3;width:250px;margin-right:12px}}
 .side h1 .mid{display:block;margin:10px 0 8px;line-height:1.5;font-size:11px}.side h1 em{display:block}
+.side h1 .mid{margin:12px 0 0}
